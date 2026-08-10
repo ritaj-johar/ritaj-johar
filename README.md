@@ -73,6 +73,12 @@
 
 <br>
 
+<h2>🚀 Projects</h2>
+<p>
+  Coming soon... 👀
+</p>
+<br>
+
 <h2>🎯 Career Path</h2>
 
 <p align="center">
@@ -83,23 +89,6 @@
 
 <br>
 
-<p align="center">
-  💻 🌐 🔐 🚀
-</p>
-
-<p align="center">
-  <i>Thanks for visiting my profile!</i> ⭐
-</p>
-<h2>🚀 Projects</h2>
-<p>
-  Coming soon... 👀
-</p>
-<br>
-<h2>🎯 Career Goal</h2>
-<p align="center">
-  <strong>Network Engineer → Network Security Engineer</strong>
-</p>
-<br>
 <p align="center">
   💻 🌐 🔐 🚀
 </p>
