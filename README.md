@@ -19,7 +19,7 @@
 <h2>📚 Currently Learning</h2>
 <ul>
   <li>🖥️ CompTIA A+</li>
-  <li>💻 C++</li>
+  <li>💻 Python</li>
   <li>🐧 Linux</li>
   <li>🔧 Git & GitHub</li>
 </ul>
@@ -28,7 +28,6 @@
 <h2>🛠️ Skills & Technologies</h2>
 <h3>💻 Programming</h3>
 <p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 </p>
 <h3>🌐 Web Development</h3>
